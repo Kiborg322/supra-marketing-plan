@@ -1,0 +1,494 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Маркетплан Супры: октябрь–декабрь</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Manrope:wght@400;500;600;700;800&display=swap">
+<style>
+/* Layout по брендбуку «Редполитика и tone of voice»: белое поле с рисованным декором, тёмно-синие плашки-облачка со скруглением с одной стороны, лавандовые маркеры под ключевыми фразами, «пузыри» сообщений */
+:root{
+  --bg:#ffffff; --fg:#1A2B4B; --muted:#55607d; --navy:#1A2B4B; --on-navy:#ffffff; --on-navy-2:#C7C9D8;
+  --lav:#9B9CB4; --mark:#C7C9D8; --bubble:#E0E2EB; --line:#d6d8e4; --surface:#F1F1F5;
+  --good:#2f7a55; --bad:#a63b3b; --hatch:#b3b5ca;
+  --f-display:"Yeseva One", Georgia, "Times New Roman", serif;
+  --f-body:"Manrope", "Segoe UI", system-ui, sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--f-body);font-size:15px;line-height:1.55;font-weight:500;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:24px 72px;overflow-x:hidden}
+.wrap{max-width:1180px;margin:0 auto;display:flex;flex-direction:column;gap:48px;position:relative}
+h1,h2,h3{font-family:var(--f-display);font-weight:400;text-wrap:balance;margin:0;line-height:1.15}
+h1{font-size:clamp(32px,5vw,50px)}
+h2{font-size:clamp(24px,3.2vw,32px)}
+p{margin:0}
+.num{font-variant-numeric:tabular-nums}
+.hl{background:var(--mark);border-radius:999px;padding:1px 10px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.sec{display:flex;flex-direction:column;gap:16px;position:relative}
+.sec-h{display:flex;flex-direction:column;gap:8px}
+.pillhead{align-self:flex-start;background:var(--navy);color:var(--on-navy);font-family:var(--f-display);font-size:18px;padding:4px 26px 6px;border-radius:999px}
+.deco{position:absolute;pointer-events:none;user-select:none;opacity:.9}
+.lt{display:inline}.dk{display:none}
+svg.spark{position:absolute;pointer-events:none;color:var(--lav)}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1.25fr 1fr;gap:28px;align-items:stretch}
+.hero-l{position:relative;padding:8px 0 0;display:flex;flex-direction:column;gap:14px;min-width:0}
+.brand{display:flex;align-items:center;gap:14px}
+.brand img.wm{height:64px;width:auto}
+.brand img.sym{height:44px;width:auto}
+.hero-l .lead{max-width:58ch;font-size:16px}
+.hero-l .meta{font-size:13px;color:var(--muted)}
+.hero-l .last-update{margin:0;font-size:.875rem;line-height:1.5;color:var(--muted)}
+.last-update time{color:var(--fg);font-weight:700;font-variant-numeric:tabular-nums}
+.hero-r{background:var(--navy);color:var(--on-navy);border-radius:48px 48px 48px 0;padding:26px;display:grid;grid-template-columns:1fr 1fr;gap:18px 16px;align-content:center;position:relative;min-width:0}
+.stat b{display:block;font-family:var(--f-display);font-weight:400;font-size:clamp(22px,2.6vw,28px);line-height:1.1}
+.stat span{font-size:12.5px;color:var(--on-navy-2);display:block;margin-top:4px}
+@media (max-width:820px){.hero{grid-template-columns:1fr}}
+
+/* insights as speech bubbles */
+.insights{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(310px,100%),1fr));gap:26px 18px}
+.ins{background:var(--bubble);border-radius:34px;padding:20px 22px 18px;display:flex;flex-direction:column;gap:8px;min-width:0;position:relative}
+.ins::after{content:"";position:absolute;bottom:-16px;left:34px;border-width:16px 0 0 26px;border-style:solid;border-color:var(--bubble) transparent transparent transparent}
+.ins:nth-child(even)::after{left:auto;right:34px;border-width:16px 26px 0 0}
+.ins .k{font-family:var(--f-display);font-size:21px;line-height:1.2}
+.ins p{font-size:14px;color:var(--muted)}
+.ins .so{font-size:13.5px;font-weight:700}
+
+/* filters */
+.bar{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font:inherit;font-size:13px;font-weight:600;border:1.5px solid var(--navy);background:var(--bg);color:var(--fg);padding:5px 14px;border-radius:999px;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--navy);color:var(--on-navy);border-color:var(--navy)}
+.chip:focus-visible,input:focus-visible{outline:2px solid var(--lav);outline-offset:2px}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--muted)}
+.legend i{display:inline-block;width:22px;height:10px;border-radius:6px;margin-right:6px;vertical-align:middle}
+
+.s-core{background:var(--navy)}
+.s-sup{background:var(--lav)}
+.s-test{background:transparent;border:2px dashed var(--navy)}
+.s-rev{background:repeating-linear-gradient(135deg,var(--hatch) 0 4px,transparent 4px 8px);border:1px solid var(--hatch)}
+.s-cut{background:transparent;border:1.5px solid var(--bad)}
+
+/* gantt */
+.scroll{overflow-x:auto;border:1.5px solid var(--line);border-radius:32px 32px 32px 0;background:var(--bg)}
+.gantt{--day:17px;display:grid;grid-template-columns:250px repeat(61,var(--day));min-width:calc(250px + 61*var(--day));font-size:12.5px}
+.gantt .hd{position:sticky;top:0;background:var(--bg);z-index:2}
+.gantt .lbl{position:sticky;left:0;background:var(--bg);z-index:1;padding:4px 10px 4px 16px;border-right:1px solid var(--line);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:flex;align-items:center;gap:6px}
+.gantt .mon{grid-row:1;padding:10px 6px 2px;font-family:var(--f-display);font-size:16px;border-left:1px solid var(--line)}
+.gantt .dn{grid-row:2;text-align:center;font-size:10.5px;color:var(--muted);padding:2px 0 4px;font-variant-numeric:tabular-nums}
+.gantt .dn.we{color:var(--fg);font-weight:800}
+.gantt .dn.hol{background:var(--mark);color:var(--fg);border-radius:6px}
+.gantt .dem{grid-row:3;display:flex;align-items:flex-end;height:48px;border-bottom:1px solid var(--line)}
+.gantt .dem div{width:100%;background:var(--mark);border-radius:8px 8px 0 0;margin:0 2px;position:relative}
+.gantt .dem div.low{background:var(--lav)}
+.gantt .dem em{position:absolute;top:-15px;left:0;right:0;text-align:center;font-style:normal;font-size:10px;color:var(--muted);font-variant-numeric:tabular-nums}
+.gantt .cell{border-bottom:1px solid var(--surface);height:28px}
+.gantt .cell.we{background:var(--surface)}
+.gantt .bar-i{height:14px;align-self:center;border-radius:8px;margin:0 1px}
+.gantt .grp{grid-column:1/-1;padding:10px 16px 4px;font-weight:700;color:var(--muted);position:sticky;left:0}
+.dot{width:8px;height:8px;border-radius:50%;flex:none}
+
+/* table */
+.tbl-wrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:900px;font-size:14px}
+th{text-align:left;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:700;padding:10px;border-bottom:2px solid var(--fg)}
+td{padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+tr.m td{padding:18px 0 8px;border-bottom:0}
+tr.m td span{display:inline-block;background:var(--navy);color:var(--on-navy);font-family:var(--f-display);font-size:18px;padding:3px 28px 5px;border-radius:0 999px 999px 0}
+td.nm b{display:block;font-weight:700}
+td.nm span{color:var(--muted);font-size:13px;display:block;margin-top:2px;max-width:54ch}
+td.nm .why{color:var(--fg);font-size:13px;margin-top:8px;padding:6px 12px;background:var(--mark);border-radius:16px;display:inline-block}
+.rs{display:flex;gap:3px;flex-wrap:wrap}
+.r{font-size:11px;font-weight:800;width:24px;height:22px;border-radius:8px;display:grid;place-items:center;border:1px solid var(--line);color:var(--muted)}
+.r.on{background:var(--navy);color:var(--on-navy);border-color:var(--navy)}
+.r.w{width:auto;padding:0 6px}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;white-space:nowrap}
+.pill i{width:18px;height:9px;border-radius:5px;display:inline-block}
+td.b{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+td.kpi{font-size:13px;max-width:30ch}
+
+/* budget */
+.budget{display:grid;grid-template-columns:1.1fr 1fr;gap:20px}
+@media (max-width:820px){.budget{grid-template-columns:1fr}}
+.panel{border-radius:40px 40px 40px 0;padding:24px;display:flex;flex-direction:column;gap:14px;min-width:0}
+.panel.light{background:var(--bubble)}
+.panel.dark{background:var(--navy);color:var(--on-navy);border-radius:40px 40px 0 40px}
+.rowx{display:flex;justify-content:space-between;gap:12px;font-variant-numeric:tabular-nums;border-bottom:1px dashed var(--lav);padding-bottom:8px}
+.rowx b{font-weight:800}
+.meter{height:16px;background:var(--bg);border-radius:10px;overflow:hidden;position:relative}
+.meter span{position:absolute;inset:0 auto 0 0;background:var(--navy);border-radius:10px}
+input[type=range]{width:100%;accent-color:#1A2B4B}
+.mon-b{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.mon-b div{background:var(--bg);border-radius:24px 24px 24px 0;padding:12px 16px}
+.mon-b b{display:block;font-family:var(--f-display);font-weight:400;font-size:22px}
+.note{font-size:13px;color:var(--muted)}
+.panel.dark h3{font-size:22px}
+ul.cuts{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px;font-size:14px;color:var(--on-navy-2)}
+ul.cuts li{padding-left:20px;position:relative}
+ul.cuts li::before{content:"—";position:absolute;left:0;color:var(--on-navy)}
+.foot{font-size:13px;color:var(--muted);display:flex;flex-direction:column;gap:6px;max-width:80ch;position:relative}
+@media (prefers-reduced-motion:no-preference){.meter span{transition:width .3s}}
+@media (max-width:820px){.deco.hide-m{display:none}}
+
+/* month calendar */
+.cal{border:1.5px solid var(--line);border-radius:32px 32px 32px 0;padding:20px;display:flex;flex-direction:column;gap:14px}
+.cal-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.cal-top h3{font-size:24px}
+.cal-nav{display:flex;gap:6px}
+.cal-nav button{font:inherit;width:40px;height:40px;border-radius:50%;border:1.5px solid var(--navy);background:var(--bg);color:var(--fg);cursor:pointer;font-size:14px}
+.cal-nav button:disabled{opacity:.3;cursor:default}
+.cal-nav button:focus-visible,.cday:focus-visible{outline:2px solid var(--lav);outline-offset:2px}
+.cal-long{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:12.5px}
+.cal-long b{font-weight:700;margin-right:4px}
+.cal-scroll{overflow-x:auto}
+.cal-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;min-width:0}
+.cwd{font-weight:800;font-size:13px;text-align:center;padding:4px 0}
+.cday{font:inherit;text-align:left;background:var(--bg);border:1px solid var(--line);border-radius:18px;min-height:112px;padding:8px;display:flex;flex-direction:column;gap:4px;cursor:pointer;color:var(--fg)}
+.cday.out{background:var(--surface);border-color:transparent;cursor:default}
+.cday.out .cn{color:var(--muted);opacity:.6}
+.cday.we{background:var(--surface)}
+.cday.sel{border:2px solid var(--navy)}
+.cn{font-size:16px;font-weight:800;font-variant-numeric:tabular-nums;display:flex;flex-wrap:wrap;align-items:center;gap:4px 6px}
+.cn small{font-size:10.5px;font-weight:700;background:var(--mark);border-radius:999px;padding:1px 8px}
+.ev{font-size:11.5px;line-height:1.25;border-radius:8px;padding:3px 6px;font-weight:600;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.ev.core{background:var(--navy);color:var(--on-navy)}
+.ev.sup{background:var(--bubble);color:var(--fg)}
+.ev.test{border:1.5px dashed var(--navy);color:var(--fg)}
+.ev.rev{background:repeating-linear-gradient(135deg,var(--mark) 0 4px,var(--bg) 4px 8px);color:var(--fg)}
+.ev.cut{border:1.5px solid var(--bad);color:var(--bad);text-decoration:line-through}
+.ev i{font-style:normal;font-weight:500;opacity:.8}
+.more{font-size:11px;color:var(--muted);font-weight:700}
+.cal-det{background:var(--bubble);border-radius:28px 28px 28px 0;padding:16px 20px;display:flex;flex-direction:column;gap:8px}
+.cal-det h4{margin:0;font-family:var(--f-display);font-weight:400;font-size:20px}
+.cal-det ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px;font-size:14px}
+.cal-det li{display:flex;gap:8px;align-items:baseline}
+.cal-det li .pill{flex:none}
+
+/* контрастные акценты календаря */
+:root{--acc-sup:#0b7a75;--acc-test:#f2b134;--acc-rev:#d9542b;--acc-cut:#8a8fa8;--acc-hol:#7b4fd1}
+.s-sup{background:var(--acc-sup)}
+.s-test{background:var(--acc-test);border:0}
+.s-rev{background:var(--acc-rev);border:0}
+.s-cut{background:transparent;border:2px dashed var(--acc-cut)}
+.ev{font-weight:700}
+.ev.core{background:var(--navy);color:#fff}
+.ev.sup{background:var(--acc-sup);color:#fff}
+.ev.test{background:var(--acc-test);color:#1a2b4b;border:0}
+.ev.rev{background:var(--acc-rev);color:#fff}
+.ev.cut{background:var(--surface);color:var(--muted);border:1.5px dashed var(--acc-cut)}
+.cn small{background:var(--acc-hol);color:#fff}
+.cday.we .cn{color:var(--acc-rev)}
+.cday.hol{border:2px solid var(--acc-hol)}
+.cal-nav{align-items:center}
+.cal-nav .mtab{width:auto;padding:0 18px;border-radius:999px;font-weight:700}
+.cal-nav .mtab[aria-pressed="true"]{background:var(--navy);color:#fff}
+.cal-top{flex-wrap:wrap}
+
+/* календарь: цвет на активность */
+.ev{border:0!important;text-decoration:none;-webkit-line-clamp:4}
+.ev.x{text-decoration:line-through}
+.dots{display:flex;flex-wrap:wrap;gap:4px;margin-top:auto;padding-top:4px}
+.dt{width:10px;height:10px;border-radius:50%;flex:none;display:inline-block;box-shadow:0 0 0 1.5px var(--bg)}
+.cal-key{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:12.5px}
+.kk{display:inline-flex;align-items:center;gap:6px}
+.kk i{font-style:normal;color:var(--muted)}
+.cal-det li .dt{margin-top:5px}
+
+.ss{font-size:12px;font-weight:700;border-radius:999px;padding:3px 10px;white-space:nowrap}
+.ss-done{background:#e2f1e8;color:#1f5e3f}.ss-wip{background:#fdf0d5;color:#7a5200}.ss-todo{background:var(--bubble);color:var(--fg)}.ss-off{background:#f6dede;color:#8a2b2b}.ss-prop{background:var(--navy);color:#fff}
+.cal-long{flex-direction:column;align-items:flex-start;font-size:14px;max-width:110ch}
+.dem-p{background:var(--navy);color:#fff;border-radius:999px;padding:3px 14px;font-weight:700;font-size:13px}
+.sync{background:var(--bubble);border-radius:24px 24px 24px 0;padding:14px 20px;max-width:90ch}.sync ul{margin:6px 0 0;padding-left:18px}
+
+/* адаптив: на телефоне календарь — компактная сетка с точками, детали дня ниже, таблица — карточки */
+.alld{display:none}
+.ev{overflow-wrap:anywhere}
+.cal-det li>span:last-child,.cal-key .kk,td.nm b,td.nm span,.note{overflow-wrap:anywhere;min-width:0}
+.cal-nav{flex-wrap:wrap}
+@media (max-width:980px){.hero-r{padding:22px}}
+@media (max-width:720px){
+  body{font-size:14.5px;padding-block:16px 48px}
+  .wrap{gap:36px}
+  .hero-r{border-radius:36px 36px 36px 0;padding:20px 18px;gap:16px 12px}
+  .brand img.wm{height:48px}
+  .ins{border-radius:28px;padding:18px}
+  .cal{padding:12px;border-radius:24px 24px 24px 0;gap:12px}
+  .cal-top h3{font-size:21px}
+  .cal-nav{width:100%;justify-content:space-between}
+  .cal-nav .mtab{padding:0 4px;flex:1;min-width:0;font-size:13px}
+  .cal-nav button:not(.mtab){flex:none}
+  .cal-det{order:1}
+  .cal-key{order:2}
+  .cal-nav button{height:38px}
+  .cal-grid{gap:3px}
+  .cwd{font-size:11px;padding:2px 0}
+  .cday{min-height:54px;padding:4px 3px;border-radius:12px;align-items:center;gap:3px}
+  .cn{font-size:13px;justify-content:center}
+  .cn small{display:none}
+  .cday.hol{border-width:2px}
+  .cday .ev,.cday .dots{display:none}
+  .alld{display:flex;flex-wrap:wrap;gap:3px;justify-content:center;margin-top:auto;max-width:100%}
+  .alld .dt{width:7px;height:7px;box-shadow:none}
+  .cal-key{font-size:12px;gap:6px 12px}
+  .cal-long{font-size:13px}
+  .cal-det{padding:14px;border-radius:22px 22px 22px 0}
+  .sec .deco,.deco.hide-m{display:none}
+  .bar{gap:8px}
+  .chips{gap:6px}
+  .chip{padding:7px 12px}
+  /* таблица → карточки */
+  .tbl-wrap{overflow:visible}
+  table,thead,tbody,tr,td{display:block;width:100%;min-width:0}
+  thead{display:none}
+  tr.m td{padding:14px 0 6px}
+  tr:not(.m){border:1.5px solid var(--line);border-radius:22px 22px 22px 0;padding:14px 14px 10px;margin-bottom:10px;display:flex;flex-direction:column;gap:8px}
+  tr:not(.m) td{border:0;padding:0;text-align:left}
+  td.d{order:-2;font-weight:800;color:var(--muted);font-size:13px}
+  td.nm{order:-1}
+  td.nm span{max-width:none}
+  td[data-l]{display:flex;gap:10px;align-items:center;justify-content:space-between;border-top:1px dashed var(--line)!important;padding-top:8px!important}
+  td[data-l]::before{content:attr(data-l);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:700;flex:none}
+  td.kpi{max-width:none;align-items:flex-start;text-align:right}
+  td.b{text-align:left}
+  .foot{font-size:12.5px}
+  .sync{border-radius:20px 20px 20px 0;padding:12px 16px}
+}
+@media (max-width:380px){.hero-r{grid-template-columns:1fr}.cday{min-height:48px}}
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <path id="plus" d="M12 3c1 0 1.4.6 1.4 1.6l-.1 5.7 5.6-.1c1 0 1.6.4 1.6 1.4s-.6 1.5-1.6 1.5l-5.6-.1.1 5.6c0 1-.4 1.6-1.4 1.6s-1.5-.6-1.5-1.6l.1-5.6-5.7.1C4 13.1 3.4 12.6 3.4 11.6S4 10.2 5 10.2l5.7.1-.1-5.7C10.6 3.6 11 3 12 3z"/>
+    <path id="star" d="M12 2.5c.9 0 1.3 1 2 3l1.3 3.5 3.8.3c2 .2 3 .4 3.2 1.3.2.9-.7 1.6-2.3 2.9l-2.8 2.3 1 3.7c.5 1.9.7 3 0 3.5-.8.5-1.7-.1-3.4-1.2L12 19.6l-2.8 2.2c-1.7 1.1-2.6 1.7-3.4 1.2-.7-.5-.5-1.6 0-3.5l1-3.7L4 13.5C2.4 12.2 1.5 11.5 1.7 10.6c.2-.9 1.2-1.1 3.2-1.3l3.8-.3L10 5.5c.7-2 1.1-3 2-3z"/>
+    <path id="rhomb" d="M12 2c1.2 0 7 6.6 7 9.8S13.2 22 12 22 5 15 5 11.8 10.8 2 12 2z"/>
+  </defs>
+</svg>
+
+<div class="wrap">
+
+<header class="hero">
+  <div class="hero-l">
+    <svg class="spark" style="top:-6px;right:12%;width:22px;height:22px"><use href="#plus" fill="currentColor"/></svg>
+    <svg class="spark" style="bottom:8px;right:4%;width:18px;height:18px"><use href="#rhomb" fill="none" stroke="currentColor" stroke-width="3"/></svg>
+    <div class="brand">
+      <img class="wm lt" src="img/supra-wordmark.png" alt="Супра">
+          </div>
+    <h1>Маркетплан на октябрь–декабрь 2026</h1>
+    <p class="last-update" id="last-update" role="status">Проверяем дату последнего обновления…</p>
+  </div>
+  <div class="hero-r">
+    <img class="deco hide-m" src="img/supra-symbol.png" alt="" style="width:90px;top:-30px;right:-18px;opacity:.95">
+    <div class="stat"><b class="num">−4,2%</b><span>выручка ноября–декабря 2025 к 2024 — база для целей</span></div>
+    <div class="stat"><b class="num">−15,0%</b><span>гостей и заказов за те же месяцы к 2024</span></div>
+    <div class="stat"><b class="num">+0,4%</b><span>выручка 1 сентября – 20 октября 2026 к 2025: сеть идёт вровень</span></div>
+    <div class="stat"><b class="num">+12,3%</b><span>вынос 1 сентября – 20 октября 2026 к 2025: растёт быстрее всех каналов</span></div>
+  </div>
+</header>
+
+<section class="sec">
+  <img class="deco hide-m" src="img/bird-lavender.png" alt="" style="width:120px;top:-34px;right:0">
+  <div class="sec-h"><span class="pillhead">Что говорят данные</span></div>
+  <div class="insights">
+    <div class="ins"><div class="k">Декабрь зала просел на 14,6% по гостям</div>
+      <p>В декабре 2025 гостей в залах на 14,6% меньше, чем в 2024, выручка зала −8,9%. Это главная дыра сезона.</p>
+      <div class="so">Корпоративы продаём с 1 ноября, а не с 11 декабря.</div></div>
+    <div class="ins"><div class="k">Будни зала вдвое слабее субботы</div>
+      <p>В ноябре–декабре 2025 выручка залов в Пн–Ср — 45–51% от субботней, гостей в Пн–Чт — 50–55% от субботы.</p>
+      <div class="so">СП и игры ставим на Пн–Чт, выходные не трогаем.</div></div>
+    <div class="ins"><div class="k">Чёрная пятница удвоила вынос</div>
+      <p>Вынос за неделю 24–30 ноября 2025 вырос на 104% к среднему за две недели до неё, доставка — на 29% (рассчитано).</p>
+      <div class="so">Распродажа сертификатов — опора ноября.</div></div>
+    <div class="ins"><div class="k">11.11 в 2025 не сработал</div>
+      <p>Доставка и вынос 11 ноября — всего +13,5% к вторнику 18 ноября без акции (рассчитано). Это ниже порога рациональности сети.</p>
+      <div class="so">В 2026 без скидки, только комбо-инфоповод.</div></div>
+    <div class="ins"><div class="k">Первая неделя декабря — самая тихая</div>
+      <p>1–7 декабря 2025 выручка залов на 27% ниже первой недели ноября — минимум сезона. Зато 22–28 декабря доставка выросла на 40% к началу месяца.</p>
+      <div class="so">Зимнее меню и бар запускаем 1 декабря, предзаказы — с 1 декабря.</div></div>
+    <div class="ins"><div class="k">Вынос растёт, доставка стоит</div>
+      <p>С 1 сентября по 20 октября 2026 к тому же периоду 2025: вынос +12,3%, доставка +1,0%, зал −1,0% по выручке при +0,9% гостей.</p>
+      <div class="so">Офферы доставки — через комбо и предзаказ, а не через скидку.</div></div>
+  </div>
+</section>
+
+<section class="sec">
+  <img class="deco hide-m" src="img/khinkali.png" alt="" style="width:62px;top:-10px;right:30px">
+  <div class="sec-h"><span class="pillhead">Календарь</span><h2>Что и когда идёт</h2></div>
+  <div class="bar">
+    <div class="chips" id="f-rest" role="group" aria-label="Ресторан"></div>
+    <div class="chips" id="f-stat" role="group" aria-label="Статус"></div>
+  </div>
+  <div class="legend"><span>Каждая активность — свой цвет: полная подпись в день запуска, дальше — точки того же цвета. Список цветов — под календарём.</span><span><i style="background:var(--acc-hol)"></i>Праздник</span></div>
+  <div class="cal" id="cal">
+    <div class="cal-top">
+      <h3 id="cal-title">Октябрь 2026</h3>
+      <div class="cal-nav"><button id="cal-prev" aria-label="Предыдущий месяц">←</button><button class="mtab" id="cal-t9">Октябрь</button><button class="mtab" id="cal-t10">Ноябрь</button><button class="mtab" id="cal-t11">Декабрь</button><button id="cal-next" aria-label="Следующий месяц">→</button></div>
+    </div>
+    <div class="cal-long" id="cal-long"></div>
+    <div class="cal-scroll"><div class="cal-grid" id="cal-grid"></div></div>
+    <div class="cal-key" id="cal-key"></div>
+    <div class="cal-det" id="cal-det"></div>
+  </div>
+</section>
+
+<section class="sec">
+  <img class="deco hide-m" src="img/grapes.png" alt="" style="width:80px;top:-20px;right:10px">
+  <div class="sec-h"><span class="pillhead">Расшивка</span><h2>Активности, цели и деньги</h2></div>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>Даты</th><th>Активность</th><th>Где</th><th>Статус</th><th>KPI</th><th>Кто</th><th>Готовность</th></tr></thead>
+    <tbody id="tbody"></tbody>
+  </table></div>
+</section>
+
+
+
+<div class="sync note" id="sync"></div>
+<footer class="foot">
+  <img class="deco hide-m" src="img/paisley.png" alt="" style="width:150px;right:0;top:-40px;opacity:.6">
+  <span>Источники: Mozg — продажи ноября–декабря 2024–2025 и 1 сентября – 20 октября 2025–2026 по каналам и дням; таблица «МаркетПлан 2026» — листы «МаркетПлан детально 2026», «МаркетПлан 2025 ИТОГ», «ОБЩИЙ БЮДЖЕТ 2025».</span>
+  <span>Активности, даты и ответственные — с листа «МП детально (по БП)». План (бюджет) Mozg на ноябрь–декабрь 2026 мне недоступен, поэтому цели заданы к факту 2025. KPI акций — по правилу сети о минимальном приросте выручки и гостей в канале акции; ниже порога акцию считаем нерациональной.</span>
+  <span>Даты 2026 сверены по дням недели: 2025 и 2026 сдвинуты на один день.</span>
+</footer>
+</div>
+
+<script>
+const RESTS=[["Ц","Центр"],["М","Меоре"],["Д","Диди"],["Р","Романи"],["Дост","Доставка"]];
+const ST={core:"Опора",sup:"Поддержка",test:"Тест",rev:"Пересмотреть",cut:"Отменено"};
+const STCLS={core:"s-core",sup:"s-sup",test:"s-test",rev:"s-rev",cut:"s-cut"};
+const A=[];
+const MONTHS={};
+// неделя 2026 (Пн) → выручка залов той же недели 2025, млн ₽
+const DEM=[["2026-11-02",30.51],["2026-11-09",27.36],["2026-11-16",27.10],["2026-11-23",24.07],["2026-11-30",22.25],["2026-12-07",24.11],["2026-12-14",25.41],["2026-12-21",26.71]];
+const HOL={"2026-11-04":"День народного единства","2026-11-11":"11.11","2026-11-27":"Чёрная пятница","2026-11-29":"День матери","2026-12-31":"Новый год"};
+const MON=["января","февраля","марта","апреля","мая","июня","июля","августа","сентября","октября","ноября","декабря"];
+const D0=new Date(2026,10,1);
+const dI=s=>{const[y,m,d]=s.split("-").map(Number);return Math.round((new Date(y,m-1,d)-D0)/864e5)};
+const dD=i=>new Date(2026,10,1+i);
+const fmt=(s,e)=>{const a=dD(dI(s)),b=dD(dI(e));if(s===e)return a.getDate()+" "+MON[a.getMonth()];
+ if(a.getMonth()===b.getMonth())return a.getDate()+"–"+b.getDate()+" "+MON[a.getMonth()];
+ return a.getDate()+" "+MON[a.getMonth()]+" – "+b.getDate()+" "+MON[b.getMonth()]};
+const rub=v=>v.toLocaleString("ru-RU").replace(/ /g," ");
+let fR="all",fS="all";
+try{fR=localStorage.getItem("mp-r")||"all";fS=localStorage.getItem("mp-s")||"all"}catch(e){}
+if(fS==="rev")fS="all";
+function chips(el,opts,cur,cb){el.innerHTML="";opts.forEach(([v,l])=>{const b=document.createElement("button");b.className="chip";b.id="c-"+el.id+"-"+v;b.textContent=l;b.setAttribute("aria-pressed",v===cur);b.onclick=()=>cb(v);el.appendChild(b)})}
+const vis=a=>(fR==="all"||a.r.includes(fR))&&(fS==="all"||a.st===fS);
+function render(){
+ chips(document.getElementById("f-rest"),[["all","Все"],...RESTS],fR,v=>{fR=v;try{localStorage.setItem("mp-r",v)}catch(e){}render()});
+ chips(document.getElementById("f-stat"),[["all","Любой статус"],...Object.entries(ST).filter(([k])=>k!=="rev")],fS,v=>{fS=v;try{localStorage.setItem("mp-s",v)}catch(e){}render()});
+ const g=document.getElementById("gantt")||document.createElement("div");let h="";
+ h+=`<div class="lbl hd" style="grid-row:1/3;grid-column:1;font-weight:600">Активность</div>`;
+ h+=`<div class="mon hd" style="grid-column:2/32">Ноябрь</div><div class="mon hd" style="grid-column:32/63">Декабрь</div>`;
+ for(let i=0;i<61;i++){const d=dD(i),wd=d.getDay(),key=`2026-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
+  h+=`<div class="dn hd${wd===0||wd===6?" we":""}${HOL[key]?" hol":""}" style="grid-column:${i+2}" ${HOL[key]?`title="${HOL[key]}"`:""}>${d.getDate()}</div>`}
+ h+=`<div class="lbl" style="grid-row:3;grid-column:1;color:var(--muted);font-size:11.5px;white-space:normal;line-height:1.25">Выручка залов<br>в 2025, млн ₽</div>`;
+ const mx=31;DEM.forEach(([s,v])=>{const i=dI(s);const end=Math.min(i+7,61);const low=v<25;
+  h+=`<div class="dem" style="grid-row:3;grid-column:${i+2}/${end+2}"><div class="${low?"low":""}" style="height:${(v/mx*40).toFixed(1)}px"><em>${v.toFixed(1).replace(".",",")}</em></div></div>`});
+ h+=`<div class="dem" style="grid-row:3;grid-column:2/3"></div>`;
+ let row=4;const list=A.filter(vis).sort((x,y)=>dI(x.s)-dI(y.s));
+ if(!list.length)h+=`<div class="grp" style="grid-row:${row}">Под этот фильтр активностей нет</div>`;
+ list.forEach(a=>{const s=dI(a.s),e=dI(a.e);
+  h+=`<div class="lbl" style="grid-row:${row};grid-column:1" title="${a.n}"><span class="dot ${STCLS[a.st]}"></span>${a.n}</div>`;
+  for(let i=0;i<61;i++){const wd=dD(i).getDay();h+=`<div class="cell${wd===0||wd===6?" we":""}" style="grid-row:${row};grid-column:${i+2}"></div>`}
+  h+=`<div class="bar-i ${STCLS[a.st]}" style="grid-row:${row};grid-column:${s+2}/${e+3}" title="${a.n}: ${fmt(a.s,a.e)}"></div>`;row++});
+ g.innerHTML=h;
+ const tb=document.getElementById("tbody");let t="";
+ [["Октябрь",9],["Ноябрь",10],["Декабрь",11]].forEach(([mn,mi])=>{const rows=list.filter(a=>dD(dI(a.s)).getMonth()===mi);if(!rows.length)return;
+  t+=`<tr class="m"><td colspan="7"><span>${mn}</span></td></tr>`;
+  rows.forEach(a=>{const tot=a.b[0]+a.b[1];
+   t+=`<tr><td class="num d" style="white-space:nowrap">${fmt(a.s,a.e)}</td>
+   <td class="nm"><b><span class="dt" style="background:${a.c};margin-right:8px;vertical-align:1px"></span>${a.n}</b><span>${a.m}</span>${a.why?`<div class="why">${a.why}</div>`:""}</td>
+   <td data-l="Где"><div class="rs">${RESTS.map(([k])=>`<span class="r${a.r.includes(k)?" on":""}${k.length>1?" w":""}">${k}</span>`).join("")}</div></td>
+   <td data-l="Статус"><span class="pill"><i class="${STCLS[a.st]}"></i>${ST[a.st]}</span></td>
+   <td class="kpi" data-l="KPI">${a.k}</td><td data-l="Кто">${a.o}</td>
+   <td data-l="Готовность"><span class="ss ss-${{"Готово":"done","В работе":"wip","Отмена":"off","Предложение":"prop"}[a.ss]||"todo"}">${a.ss}</span></td></tr>`})});
+ tb.innerHTML=t;
+ renderCal();
+}
+
+
+let calM=9,calSel=null;
+const MN=["Январь","Февраль","Март","Апрель","Май","Июнь","Июль","Август","Сентябрь","Октябрь","Ноябрь","Декабрь"];
+const ymd=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
+const len=a=>dI(a.e)-dI(a.s)+1;
+const PAL=Array.from({length:160},(_,i)=>{const h=(i*137.508)%360,l=[34,46,58][i%3],sat=[70,62,78][(i>>1)%3];const f=n=>{const k=(n+h/30)%12,a=sat/100*Math.min(l/100,1-l/100);return Math.round(255*(l/100-a*Math.max(-1,Math.min(k-3,9-k,1)))).toString(16).padStart(2,"0")};return "#"+f(0)+f(8)+f(4)});
+const lumi=h=>{const n=parseInt(h.slice(1),16),c=[n>>16,(n>>8)&255,n&255].map(v=>{v/=255;return v<=.03928?v/12.92:((v+.055)/1.055)**2.4});return .2126*c[0]+.7152*c[1]+.0722*c[2]};
+function recolor(){[...A].sort((x,y)=>dI(x.s)-dI(y.s)||x.n.localeCompare(y.n)).forEach((a,i)=>{a.c=PAL[i%PAL.length];a.tc=lumi(a.c)>.35?"#1a2b4b":"#fff"})}
+recolor();
+function renderCal(){
+ const list=A.filter(vis).sort((x,y)=>dI(x.s)-dI(y.s)||len(y)-len(x));
+ const first=new Date(2026,calM,1),last=new Date(2026,calM+1,0);
+ const mStart=dI(ymd(first)),mEnd=dI(ymd(last));
+ document.getElementById("cal-title").textContent=MN[calM]+" 2026";
+ document.getElementById("cal-prev").disabled=calM===9;
+ document.getElementById("cal-next").disabled=calM===11;
+ [9,10,11].forEach(m=>document.getElementById("cal-t"+m).setAttribute("aria-pressed",calM===m));
+ const MI=MONTHS[MN[calM]];document.getElementById("cal-long").innerHTML=MI?`<span class="dem-p">Спрос: ${MI.demand.toLowerCase()}</span><span>${MI.text}</span>`:"";
+ if(window.matchMedia("(max-width:720px)").matches&&(!calSel||dD(dI(calSel)).getMonth()!==calM)){const t=new Date();calSel=ymd(t.getFullYear()===2026&&t.getMonth()===calM?t:new Date(2026,calM,1))}
+ const g=document.getElementById("cal-grid");
+ let h=["Пн","Вт","Ср","Чт","Пт","Сб","Вс"].map(w=>`<div class="cwd">${w}</div>`).join("");
+ const lead=(first.getDay()+6)%7,start=new Date(2026,calM,1-lead),cells=Math.ceil((lead+last.getDate())/7)*7;
+ for(let k=0;k<cells;k++){
+  const d=new Date(start.getFullYear(),start.getMonth(),start.getDate()+k),key=ymd(d),i=dI(key),inM=d.getMonth()===calM,wd=d.getDay();
+  if(!inM){h+=`<div class="cday out" aria-hidden="true"><span class="cn">${d.getDate()}</span></div>`;continue}
+  const on=list.filter(a=>dI(a.s)<=i&&dI(a.e)>=i);
+  // старт в этот день, либо первый день месяца для активности, начатой раньше
+  const lab=on.filter(a=>dI(a.s)===i||(i===mStart&&dI(a.s)<mStart));
+  const dots=on.filter(a=>!lab.includes(a));
+  const chips=lab.map(a=>`<span class="ev${a.st==="cut"?" x":""}" style="background:${a.c};color:${a.tc}">${a.n}${len(a)>1?` <i>до ${dD(dI(a.e)).getDate()} ${MON[dD(dI(a.e)).getMonth()]}</i>`:""}${dI(a.s)<i?` <i>(с ${dD(dI(a.s)).getDate()} ${MON[dD(dI(a.s)).getMonth()]})</i>`:""}</span>`).join("");
+  const dt=dots.length?`<span class="dots">${dots.map(a=>`<span class="dt" style="background:${a.c}" title="${a.n}"></span>`).join("")}</span>`:"";
+  const alld=`<span class="alld">${on.map(a=>`<span class="dt" style="background:${a.c}"></span>`).join("")}</span>`;
+  h+=`<button class="cday${wd===0||wd===6?" we":""}${HOL[key]?" hol":""}${calSel===key?" sel":""}" id="cd-${key}" data-k="${key}" aria-label="${d.getDate()} ${MON[d.getMonth()]}: ${on.length} активностей"><span class="cn">${d.getDate()}${HOL[key]?`<small>${HOL[key]}</small>`:""}</span>${chips}${dt}${alld}</button>`;
+ }
+ g.innerHTML=h;
+ g.querySelectorAll(".cday[data-k]").forEach(b=>b.onclick=()=>{calSel=b.dataset.k;renderCal()});
+ const inMonth=list.filter(a=>dI(a.s)<=mEnd&&dI(a.e)>=mStart);
+ document.getElementById("cal-key").innerHTML=inMonth.map(a=>`<span class="kk"><span class="dt" style="background:${a.c}"></span>${a.n} <i>${fmt(a.s,a.e)}</i></span>`).join("");
+ const det=document.getElementById("cal-det");
+ if(!calSel||dD(dI(calSel)).getMonth()!==calM){det.innerHTML=`<h4>Нажмите на день</h4><p class="note">Покажу всё, что идёт в этот день, — в том числе активности, отмеченные точками.</p>`;return}
+ const i=dI(calSel),all=list.filter(a=>dI(a.s)<=i&&dI(a.e)>=i).sort((x,y)=>len(x)-len(y)),d=dD(i);
+ det.innerHTML=`<h4>${d.getDate()} ${MON[d.getMonth()]}${HOL[calSel]?" · "+HOL[calSel]:""}</h4>`+(all.length?`<ul>${all.map(a=>`<li><span class="dt" style="background:${a.c}"></span><span><b>${a.n}</b> — ${fmt(a.s,a.e)}, ${a.o} · ${ST[a.st]}</span></li>`).join("")}</ul>`:`<p class="note">В этот день активностей нет.</p>`);
+}
+document.getElementById("cal-prev").addEventListener("click",()=>{if(calM>9){calM--;calSel=null;renderCal()}});
+document.getElementById("cal-next").addEventListener("click",()=>{if(calM<11){calM++;calSel=null;renderCal()}});
+document.getElementById("cal-t9").addEventListener("click",()=>{calM=9;calSel=null;renderCal()});
+document.getElementById("cal-t10").addEventListener("click",()=>{calM=10;calSel=null;renderCal()});
+document.getElementById("cal-t11").addEventListener("click",()=>{calM=11;calSel=null;renderCal()});
+render();
+// Data lives on the same private Site. Codex refreshes plan.json from Google Sheets.
+const escapeText=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmtTs=t=>new Intl.DateTimeFormat("ru-RU",{timeZone:"Asia/Vladivostok",day:"numeric",month:"long",hour:"2-digit",minute:"2-digit"}).format(new Date(t));
+const formatUpdateDate=new Intl.DateTimeFormat("ru-RU",{timeZone:"Asia/Vladivostok",day:"numeric",month:"long",year:"numeric"});
+const formatUpdateTime=new Intl.DateTimeFormat("ru-RU",{timeZone:"Asia/Vladivostok",hour:"2-digit",minute:"2-digit"});
+function showLastUpdate(p){
+ const line=document.getElementById("last-update");
+ const date=p?.syncedAt ? new Date(p.syncedAt) : null;
+ if(!date||!Number.isFinite(date.getTime())){
+  line.textContent="Дата последнего обновления недоступна";
+  return;
+ }
+ const time=document.createElement("time");
+ time.dateTime=date.toISOString();
+ time.textContent=formatUpdateDate.format(date).replace(/\s*г\.$/u,"")+", "+formatUpdateTime.format(date);
+ line.replaceChildren("Последнее обновление из таблицы: ",time," (Владивосток)");
+}
+function showSync(p){
+ showLastUpdate(p);
+ const el=document.getElementById("sync");if(!el)return;
+ if(!p){el.textContent="Не удалось загрузить календарь. Обновите страницу.";return}
+ const ch=(p.changes||[]).slice(0,8);
+ el.innerHTML=`<b>Сверено с листом «МП детально (по БП)»:</b> ${fmtTs(p.syncedAt)}`+(ch.length?`<ul>${ch.map(c=>`<li>${escapeText(c)}</li>`).join("")}</ul>`:' · расхождений не было');
+}
+(async()=>{try{
+ const res=await fetch("./plan.json",{cache:"no-cache",credentials:"same-origin"});
+ if(!res.ok)throw new Error("Plan unavailable");const p=await res.json();
+ if(!Array.isArray(p.activities)||!p.months)throw new Error("Invalid plan");
+ p.activities.forEach(x=>{const a=Object.assign({b:[0,0],r:[],k:"—",o:"—",ss:"Не начато",st:"sup"},x);
+ for(const field of ["n","m","k","o","ss","why"])if(a[field]!=null)a[field]=escapeText(a[field]);
+ A.push(a);});
+ for(const [key,v] of Object.entries(p.months))MONTHS[key]={demand:escapeText(v.demand),text:escapeText(v.text)};
+ recolor();render();showSync(p);
+}catch(e){showSync(null)}})();
+</script>
+
+</body></html>
